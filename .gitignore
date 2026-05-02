@@ -1,0 +1,19 @@
+# Data files
+assets/*.csv
+
+# Secrets
+assets/SECRETS.ini
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+eda/.ipynb_checkpoints/
